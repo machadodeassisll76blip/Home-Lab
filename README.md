@@ -1,1 +1,29 @@
-# Home-Lab
+# Azrael Home Lab — Cyber Range educativo
+
+Aplicação estática em português para aprender segurança ofensiva e defensiva em um ambiente didático. O laboratório roda inteiramente no navegador e não precisa de dependências nem backend. Inclui tema persistente, central de ajuda, controles para toque, histórico/autocompletar simulado e cache offline como PWA.
+
+## Executar
+
+Para uso rápido, abra `index.html` diretamente em um navegador moderno. Para ativar o modo instalável e o cache offline, sirva a pasta por HTTP local (service workers não funcionam em `file://`): por exemplo, execute `python3 -m http.server 8000 --bind 127.0.0.1` nesta pasta e acesse `http://localhost:8000`. Não há etapa de build nem chamadas para serviços externos. Na primeira visita via localhost, o app armazena os arquivos estáticos. Aguarde o indicador **CACHE PRONTO** antes de desconectar; se aparecer **CACHE PENDENTE**, recarregue com conexão local disponível.
+
+## Usar o laboratório
+
+1. Abra **Laboratórios** e selecione uma missão guiada.
+2. No **Simulador de alvos**, leia o objetivo e marque **Confirmo escopo**. A autorização só vale para a simulação local e é revogada ao reiniciar o ambiente.
+3. Use `help` no terminal para ver a lista fechada de comandos. Para completar uma missão: reconhecimento usa `scan`; falha web usa `inspect` seguido de `exploit-sim`; autenticação usa `auth-sim`; impacto usa `impact-sim`. `targets` mostra o inventário.
+4. Consulte **Topologia** para ver os nós fictícios e **Análise defensiva** para investigar os eventos gerados. Volte ao simulador para registrar a conclusão da missão.
+5. Peça uma dica no cartão da missão (custa 10 XP), conclua o objetivo e acompanhe pontuação e progresso no painel.
+6. Use o botão ↻ no perfil para zerar o progresso, autorização, pontuação e eventos desta sessão.
+7. Use **Tema claro/escuro** no cabeçalho; a preferência é salva neste navegador e, antes de uma escolha manual, segue o tema do sistema. **Ajuda** abre a busca, glossário e FAQ contextual.
+8. No terminal, os botões Tab, Ctrl, setas, `/` e `|` auxiliam no celular. Setas percorrem o histórico de comandos e Tab completa somente entradas da lista permitida.
+
+## Limites de segurança
+
+O terminal não é um shell: interpreta apenas comandos conhecidos por código JavaScript local. Os alvos são inventário estático fictício. Não há chamadas de rede, descoberta de hosts, execução de comandos do sistema ou interação com serviços reais. Exploração, tentativas de credenciais, indisponibilidade e comportamento de malware são exclusivamente eventos inventados para análise defensiva. O controle de escopo é uma barreira educativa da interface, não uma autorização para testar outros sistemas.
+
+## Arquivos
+
+- `index.html` — estrutura da aplicação
+- `styles.css` — visual responsivo grafite e bordô
+- `app.js` — navegação, estado local, missões e respostas simuladas
+- `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-192.png`, `icon-512.png` — instalação e cache offline do app shell
