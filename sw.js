@@ -1,5 +1,5 @@
-const CACHE = 'azrael-home-lab-shell-v15';
-const APP_FILES = ['./', './index.html', './styles.css?v=5', './app.js?v=9', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './sw.js?v=15'];
+const CACHE = 'azrael-home-lab-shell-v16';
+const APP_FILES = ['./', './index.html', './styles.css?v=6', './app.js?v=10', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './sw.js?v=16'];
 const APP_URLS = APP_FILES.map(path => new URL(path, self.registration.scope).href);
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
