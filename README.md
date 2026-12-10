@@ -19,7 +19,9 @@ Para uso rápido, abra `index.html` diretamente em um navegador moderno. Para at
 
 ## Ferramentas e OSINT
 
-Abra **Ferramentas & OSINT** para estudar WHOIS, Nmap, Sherlock, dig e OWASP ZAP. Cada cartão explica o propósito, limites de interpretação e cuidados de privacidade; o botão mostra uma saída inventada localmente. Nenhuma dessas ferramentas é instalada ou executada, e nenhuma consulta é enviada a domínios, redes, plataformas ou pessoas reais.
+Abra **Ferramentas & OSINT** para estudar WHOIS, Nmap, Sherlock, dig, OWASP ZAP, Wireshark, Burp Suite Community, Semgrep Community, Gitleaks, Trivy, OWASP Threat Dragon e OWASP Juice Shop. Cada cartão traz propósito, custo/edição, tutorial, limites e link oficial; o botão mostra uma saída inventada localmente. A página não instala nem executa ferramentas e não envia consultas a domínios, redes, plataformas ou pessoas.
+
+Os tutoriais de ferramentas externas pressupõem arquivos próprios ou laboratório autorizado. Alguns comandos usam rede para baixar regras, bases de avisos ou imagens oficiais; o texto de cada guia explica esse ponto. O Juice Shop é o único alvo vulnerável listado e a instrução de exemplo o publica apenas em `127.0.0.1`; nunca altere esse bind para uma interface pública.
 
 O roteiro de OSINT apresenta quatro etapas: definir pergunta e autorização, minimizar dados, corroborar fontes e proteger/descartar registros. Nos exemplos, use apenas nomes e domínios reservados fictícios. Sherlock é discutido como ferramenta de busca por identificadores, com ênfase em consentimento e falsos positivos; a tela não pesquisa usuários.
 
