@@ -69,3 +69,8 @@ html[data-theme="light"] .frame-group{border-color:#e4d8dc}
 .frame-choice .frame-preview{position:relative;z-index:2}
 .frame-choice b{position:relative;z-index:3;max-width:100%;overflow-wrap:anywhere}
 @media(max-width:720px){.frame-choice{min-height:130px}}
+
+
+/* Align the brand initial independently from its small underscore accent. */
+.brand-mark{position:relative;display:grid;place-items:center;line-height:1;overflow:hidden}
+.brand-mark>span{position:absolute;right:5px;bottom:4px;font-size:8px;line-height:1}
