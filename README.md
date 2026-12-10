@@ -1,6 +1,6 @@
 # Azrael Home Lab — Cyber Range educativo
 
-Aplicação estática em português para aprender segurança ofensiva e defensiva em um ambiente didático. O laboratório roda inteiramente no navegador e não precisa de dependências nem backend. Inclui tema persistente, central de ajuda, controles para toque, histórico/autocompletar simulado e cache offline como PWA.
+Aplicação estática em português para aprender segurança ofensiva e defensiva em um ambiente didático. O laboratório roda inteiramente no navegador e não precisa de dependências nem backend. Inclui perfil personalizável, caderno por tópicos, flashcards, tema persistente, central de ajuda, controles para toque, histórico/autocompletar simulado e cache offline como PWA. Os guias extensos de ferramentas são carregados sob demanda.
 
 ## Executar
 
@@ -13,9 +13,10 @@ Para uso rápido, abra `index.html` diretamente em um navegador moderno. Para at
 3. Use `help` no terminal para ver a lista fechada de comandos. Para completar uma missão: reconhecimento usa `scan`; falha web usa `inspect` seguido de `exploit-sim`; autenticação usa `auth-sim`; impacto usa `impact-sim`. `targets` mostra o inventário.
 4. Consulte **Topologia** para ver os nós fictícios e **Análise defensiva** para investigar os eventos gerados. Volte ao simulador para registrar a conclusão da missão.
 5. Peça uma dica no cartão da missão (custa 10 XP), conclua o objetivo e acompanhe pontuação e progresso no painel.
-6. Use o botão ↻ no perfil para zerar o progresso, autorização, pontuação e eventos desta sessão.
-7. Use **Tema claro/escuro** no cabeçalho; a preferência é salva neste navegador e, antes de uma escolha manual, segue o tema do sistema. **Ajuda** abre a busca, glossário e FAQ contextual.
-8. No terminal, os botões Tab, Ctrl, setas, `/` e `|` auxiliam no celular. Setas percorrem o histórico de comandos e Tab completa somente entradas da lista permitida.
+6. Em **Caderno**, crie tópicos para organizar notas e flashcards para revisão; clique em cada cartão para virar e marque quando aprendeu. Em **Meu perfil**, personalize tema, moldura, foto e banner. Imagens e textos permanecem no navegador; JPG/PNG/WebP são reduzidos, GIFs animados têm limite de 300 KB.
+7. Use o botão ↻ no perfil para zerar o progresso, autorização, pontuação e eventos desta sessão; a personalização do perfil é preservada.
+8. Use **Tema claro/escuro** no cabeçalho; a preferência é salva neste navegador e, antes de uma escolha manual, segue o tema do sistema. **Ajuda** abre a busca, glossário e FAQ contextual.
+9. No terminal, os botões Tab, Ctrl, setas, `/` e `|` auxiliam no celular. Setas percorrem o histórico de comandos e Tab completa somente entradas da lista permitida.
 
 ## Ferramentas e OSINT
 
@@ -35,5 +36,6 @@ O terminal não é um shell: interpreta apenas comandos conhecidos por código J
 
 - `index.html` — estrutura da aplicação
 - `styles.css` — visual responsivo grafite e bordô
-- `app.js` — navegação, estado local, missões, aulas de ferramentas e respostas simuladas
+- `app.js` — navegação, estado local, perfil, caderno, missões e simulador
+- `tool-guides.js` — tutoriais carregados somente ao abrir Ferramentas & OSINT
 - `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-192.png`, `icon-512.png` — instalação e cache offline do app shell
