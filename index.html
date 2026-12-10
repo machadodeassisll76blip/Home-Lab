@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0d10"><meta name="description" content="Aprenda cibersegurança na prática, com responsabilidade.">
   <meta name="color-scheme" content="dark light"><link rel="manifest" href="manifest.webmanifest">
-  <title>Azrael Home Lab — Cyber Range</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=7">
+  <title>Azrael Home Lab — Cyber Range</title><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=8">
   <script>try{const savedTheme=localStorage.getItem('bytebase-theme');document.documentElement.dataset.theme=savedTheme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch{document.documentElement.dataset.theme='dark'}</script>
 </head>
 <body>
@@ -21,10 +21,11 @@
       <a class="nav-link" href="#topologia" data-page="topologia"><span>⌁</span> Topologia</a>
       <a class="nav-link" href="#defesa" data-page="defesa"><span>▤</span> Análise defensiva</a>
       <a class="nav-link" href="#anotacoes" data-page="anotacoes"><span>✎</span> Caderno</a>
+      <a class="nav-link" href="#perfil" data-page="perfil"><span>◈</span> Meu perfil</a>
     </nav>
     <div class="side-label progress-label">SEU PROGRESSO</div>
     <div class="side-progress"><div class="side-progress-line"><span>Progresso geral</span><b id="side-percent">0%</b></div><div class="progress-track"><i id="side-progress-fill"></i></div><small id="side-progress-caption">0 de 4 laboratórios concluídos</small></div>
-    <div class="sidebar-bottom"><div class="streak-card"><span class="flame">✳</span><span><b id="streak-count">0 XP</b><small>pontuação da sessão</small></span><span class="streak-dots">●</span></div><div class="profile"><div class="avatar">A</div><span><b>Aprendiz</b><small>Operador autorizado</small></span><button id="reset-progress" title="Reiniciar ambiente" aria-label="Reiniciar ambiente">↻</button></div></div>
+    <div class="sidebar-bottom"><div class="streak-card"><span class="flame">✳</span><span><b id="streak-count">0 XP</b><small>pontuação da sessão</small></span><span class="streak-dots">●</span></div><div class="profile"><button class="profile-open" type="button" data-page-link="perfil" aria-label="Abrir meu perfil"><span class="avatar frame-neon">A</span><span><b class="profile-name">Aprendiz</b><small class="profile-tagline">Operador autorizado</small></span></button><button id="reset-progress" title="Reiniciar ambiente" aria-label="Reiniciar ambiente">↻</button></div></div>
   </aside>
   <main class="main-content" id="main-content">
     <header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false">☰</button><div class="breadcrumb">AZRAEL HOME LAB <span>/</span> <b id="breadcrumb-page">Painel</b></div><div class="top-actions"><span class="connection-badge" id="connection-status" role="status" aria-live="polite">LOCAL</span><span class="safe-badge"><i></i> RANGE ISOLADO · SEM REDE</span><button class="top-action" id="theme-toggle" type="button" aria-label="Alternar tema">☼ <span>Tema</span></button><button class="top-action" id="help-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="help-drawer" aria-label="Abrir central de ajuda">? <span>Ajuda</span></button></div></header>
@@ -46,5 +47,5 @@
     <details><summary>Como usar o laboratório sem internet?</summary><p>Abra o site uma vez em localhost para instalar os arquivos do app no cache. Depois ele pode ser reaberto offline pelo mesmo endereço local.</p></details>
   </div>
 </aside>
-<script src="app.js?v=11"></script>
+<script src="app.js?v=13"></script>
 </body></html>
