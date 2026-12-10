@@ -17,6 +17,14 @@ Para uso rápido, abra `index.html` diretamente em um navegador moderno. Para at
 7. Use **Tema claro/escuro** no cabeçalho; a preferência é salva neste navegador e, antes de uma escolha manual, segue o tema do sistema. **Ajuda** abre a busca, glossário e FAQ contextual.
 8. No terminal, os botões Tab, Ctrl, setas, `/` e `|` auxiliam no celular. Setas percorrem o histórico de comandos e Tab completa somente entradas da lista permitida.
 
+## Ferramentas e OSINT
+
+Abra **Ferramentas & OSINT** para estudar WHOIS, Nmap, Sherlock, dig e OWASP ZAP. Cada cartão explica o propósito, limites de interpretação e cuidados de privacidade; o botão mostra uma saída inventada localmente. Nenhuma dessas ferramentas é instalada ou executada, e nenhuma consulta é enviada a domínios, redes, plataformas ou pessoas reais.
+
+O roteiro de OSINT apresenta quatro etapas: definir pergunta e autorização, minimizar dados, corroborar fontes e proteger/descartar registros. Nos exemplos, use apenas nomes e domínios reservados fictícios. Sherlock é discutido como ferramenta de busca por identificadores, com ênfase em consentimento e falsos positivos; a tela não pesquisa usuários.
+
+As páginas de missão explicam o conceito estudado e a evidência necessária. O simulador descreve portas e nós; a topologia explica cada componente; a análise defensiva inclui um roteiro de triagem e o caderno sugere uma estrutura para separar contexto, observação, hipótese e defesa.
+
 ## Limites de segurança
 
 O terminal não é um shell: interpreta apenas comandos conhecidos por código JavaScript local. Os alvos são inventário estático fictício. Não há chamadas de rede, descoberta de hosts, execução de comandos do sistema ou interação com serviços reais. Exploração, tentativas de credenciais, indisponibilidade e comportamento de malware são exclusivamente eventos inventados para análise defensiva. O controle de escopo é uma barreira educativa da interface, não uma autorização para testar outros sistemas.
@@ -25,5 +33,5 @@ O terminal não é um shell: interpreta apenas comandos conhecidos por código J
 
 - `index.html` — estrutura da aplicação
 - `styles.css` — visual responsivo grafite e bordô
-- `app.js` — navegação, estado local, missões e respostas simuladas
+- `app.js` — navegação, estado local, missões, aulas de ferramentas e respostas simuladas
 - `manifest.webmanifest`, `sw.js`, `icon.svg`, `icon-192.png`, `icon-512.png` — instalação e cache offline do app shell
